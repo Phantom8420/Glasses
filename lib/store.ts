@@ -315,6 +315,7 @@ export function normalizeDB(input: unknown): DB {
     ossStandpoints: d.ossStandpoints ?? {},
     settings: {
       currency: d.settings?.currency || "₹",
+      homeView: d.settings?.homeView === "insights" ? "insights" : "classic",
       // A save from before onboarding existed keeps every tab; only a fresh
       // install (explicit null) goes through setup.
       features:

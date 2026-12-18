@@ -230,6 +230,8 @@ export interface Settings {
   currency: string;
   /** Tab ids the user picked at first run. null = hasn't done setup yet. */
   features: string[] | null;
+  /** Which view the home tab opens: the calendar, or the chart-first Insights. */
+  homeView?: "classic" | "insights";
 }
 
 export interface LearningGoal {
